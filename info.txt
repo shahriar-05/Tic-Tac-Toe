@@ -1,0 +1,41 @@
+--in html-> writing .container and pressing enter gives
+<div class="container"></div  automatically
+
+--flex-wrap:wrap; -->if no space,move content to next line
+
+--gap:15px; --> sets 15px gap between rows and columns in flexbox
+
+-- in css, 
+*{
+
+}  --> this targets styling of all elements
+
+-- vh=viewport height (viewport= user's visible area of a webpage)
+1 vh= 1% of the viewport height
+
+--vw=viewport width
+10 vh= 10% of the viewport width
+
+
+--vmin= viewport minimum (smaller of the viewport's height and width)
+40vmin = 40% of the vmin
+
+--vmax= viewport maximum (larger of the viewport's height and width)
+40vmax = 40% of the vmax
+
+--button.disabled=true;  --> button no longer works (not clickable)
+
+--------------------------------------------------------------------
+
+-- the game runs based on the logic of 2d array positions
+e.g game winning combinations
+0,1,2
+3,4,5  row-wise
+6,7,8
+
+0,3,6
+1,4,7  column-wise
+2,5,8
+
+0,4,8
+2,4,6  diagonally
